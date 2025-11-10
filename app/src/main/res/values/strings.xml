@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Simple Calculator</string>
+    <string name="subtitle">Perform basic arithmetic operations</string>
+    <string name="hint_number_a">Enter first number</string>
+    <string name="hint_number_b">Enter second number</string>
+
+    <!-- Calculator Button Labels -->
+    <string name="btn_0">0</string>
+    <string name="btn_1">1</string>
+    <string name="btn_2">2</string>
+    <string name="btn_3">3</string>
+    <string name="btn_4">4</string>
+    <string name="btn_5">5</string>
+    <string name="btn_6">6</string>
+    <string name="btn_7">7</string>
+    <string name="btn_8">8</string>
+    <string name="btn_9">9</string>
+
+    <!-- Operations -->
+    <string name="btn_add">+</string>
+    <string name="btn_sub">−</string>
+    <string name="btn_mul">×</string>
+    <string name="btn_div">÷</string>
+    <string name="btn_equals">=</string>
+    <string name="btn_decimal">.</string>
+
+    <!-- Special Buttons -->
+    <string name="btn_clear">Clear</string>
+    <string name="btn_backspace">⌫</string>
+
+    <!-- Display -->
+    <string name="display_zero">0</string>
+    <string name="error_text">Error</string>
+
+    <!-- Input Validation Error Messages -->
+    <string name="error_max_digits">Number too long</string>
+    <string name="error_invalid_number">Invalid number</string>
+    <string name="error_incomplete_number">Incomplete number</string>
+    <string name="error_overflow">Number overflow</string>
+    <string name="error_number_too_large">Number too large</string>
+    <string name="error_result_too_long">Result too long</string>
+    <string name="error_calculation">Calculation error</string>
+    <string name="error_tap_clear">Tap Clear to continue</string>
+
+    <!-- Legacy strings -->
+    <string name="operations_label">Choose Operation</string>
+    <string name="result_label">Result</string>
+    <string name="label_result_default">—</string>
+    <string name="error_empty">Please enter both numbers.</string>
+    <string name="error_nan">Inputs must be valid numbers.</string>
+    <string name="error_div_zero">Cannot divide by zero</string>
+</resources>

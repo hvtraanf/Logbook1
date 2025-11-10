@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="primary">#6750A4</color>
+    <color name="primary_variant">#4F378B</color>
+    <color name="secondary">#625B71</color>
+
+    <!-- Surface Colors -->
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="surface_container">#F3EDF7</color>
+
+    <!-- Calculator specific colors -->
+    <color name="calculator_background">#1C1C1E</color>
+
+    <!-- Calculator Button Colors (iOS Calculator style) -->
+    <color name="calculator_number_button">#505050</color>
+    <color name="calculator_number_button_pressed">#6A6A6A</color>
+
+    <color name="calculator_operator_button">#FF9F0A</color>
+    <color name="calculator_operator_button_pressed">#FFB143</color>
+
+    <color name="calculator_secondary_button">#A6A6A6</color>
+    <color name="calculator_secondary_button_pressed">#BFBFBF</color>
+
+    <!-- Display Colors -->
+    <color name="calculator_display_background">#2C2C2E</color>
+    <color name="calculator_display_text">#FFFFFF</color>
+    <color name="calculator_display_secondary">#8E8E93</color>
+
+    <color name="operation_button">#6750A4</color>
+    <color name="operation_button_pressed">#4F378B</color>
+    <color name="result_background">#E8F5E8</color>
+    <color name="error_color">#B3261E</color>
+</resources>
